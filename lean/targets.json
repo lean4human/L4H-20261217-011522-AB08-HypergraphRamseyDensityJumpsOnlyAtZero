@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011522-AB08-HypergraphRamseyDensityJumpsOnlyAtZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ec8bd07eeec387ff3dd20b129b00f9cf951cf0b914a405c90a6e6f3b7836082c",
+      "source": {
+        "revision": "4e5fa11d7e42b10510d533c777d389768dcd8d5c",
+        "path": "README.md",
+        "sha256": "8a273f4e446a08053099f50ceb1eb284d0bd8e9731fab622cec0d7a0a9233a19",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed pp. 21–22, the two-color hypergraph discussion after equation (30). The question asks “Does the change occur continuously or are there jumps? Is there only one jump?” Erdős then guesses that the jump occurs all in one step at zero.",
+        "prior_credit": "Dhruv Mubayi, Large blow-ups of uniform hypergraphs, arXiv version 1, Corollary 3, proves the positive-density order for all uniformities in the conjecture and the zero-density jump for uniformity at least four. For triples, Conlon, Fox and Sudakov established the positive-density order with the matching probabilistic bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Erdős conjectured that the only change in the asymptotic order of the threshold occurs at zero density. Is it true that for every $t\\ge 3$, the following two conditions hold?\n\n- For each fixed $0<\\alpha<1/2$, there are positive constants $c,C$ depending on $t,\\alpha$ such that for all sufficiently large $n$,\n  $$c(\\log n)^{1/(t-1)}\\le F^{(t)}(n,\\alpha)\\le C(\\log n)^{1/(t-1)}.$$\n- At $\\alpha=0$, there is no such two-sided bound by positive constant multiples of $(\\log n)^{1/(t-1)}$ for all sufficiently large $n$.\n\nThe limit variable is the vertex count $n\\to\\infty$. Each comparison fixes the density before taking this limit.",
+          "title": "Erdős’s single-jump conjecture for two-color hypergraph Ramsey thresholds",
+          "value": "State the two-color Ramsey threshold with a precise interpretation of the jump. This makes the comparison at zero density and the common growth order at positive densities individually verifiable."
+        },
+        "zh": {
+          "statement": "Erdős 猜测阈值的渐近增长阶只在零密度处发生变化。是否对每个 $t\\ge 3$，以下两个条件都成立？\n\n- 对每个固定的 $0<\\alpha<1/2$，存在依赖于 $t,\\alpha$ 的正常数 $c,C$，使所有充分大的 $n$ 都满足\n  $$c(\\log n)^{1/(t-1)}\\le F^{(t)}(n,\\alpha)\\le C(\\log n)^{1/(t-1)}.$$\n- 当 $\\alpha=0$ 时，$(\\log n)^{1/(t-1)}$ 的正的常数倍无法在所有充分大的 $n$ 上同时给出上下界。\n\n极限变量是顶点数 $n\\to\\infty$。每次比较先固定密度，再取极限。",
+          "title": "Erdős 关于超图双色 Ramsey 阈值的单跳跃猜想",
+          "value": "明确写出双色 Ramsey 阈值的跳跃含义，使零密度处的增长阶比较和正密度下的共同增长阶均可分别验证。"
+        }
+      }
+    }
+  }
 }
